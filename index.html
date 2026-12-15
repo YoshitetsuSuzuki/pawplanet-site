@@ -42,7 +42,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@500;700&display=swap"></noscript>
 <style>
 :root{
   --paper:#FBF7F0; --paper2:#F3ECE0; --card:#FFFDF9;
@@ -63,7 +64,7 @@ img{max-width:100%;height:auto;display:block}
 a{color:var(--leaf)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 section{padding:88px 0;position:relative}
-h1,h2,h3{font-weight:900;letter-spacing:.01em}
+h1,h2,h3{font-weight:700;letter-spacing:.01em}
 h2{font-size:clamp(1.75rem,6.6vw,2.9rem);line-height:1.32;margin:0 0 14px;text-wrap:balance}
 h1:lang(ja),h2:lang(ja),h3:lang(ja){word-break:keep-all;overflow-wrap:anywhere}
 .chap{display:flex;align-items:center;gap:12px;font-size:.8rem;font-weight:700;color:var(--ink3);letter-spacing:.14em;margin-bottom:14px;text-transform:uppercase}
@@ -175,7 +176,7 @@ dialog::backdrop{background:rgba(35,44,69,.45);backdrop-filter:blur(2px)}
 .dlg .meta{font-size:.78rem;color:var(--ink3);font-weight:700;letter-spacing:.06em}
 .evo{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:end;gap:2px;margin:18px 0 8px}
 .evo img{width:100%;aspect-ratio:1;object-fit:contain}
-.evo i{font-style:normal;color:var(--line);font-weight:900;align-self:center}
+.evo i{font-style:normal;color:var(--line);font-weight:700;align-self:center}
 .evo figcaption{font-size:.7rem;color:var(--ink2);font-weight:700}
 .evo figure{margin:0}
 .dlg .close{margin-top:12px;font:inherit;font-weight:700;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:9px 26px;cursor:pointer}
@@ -187,7 +188,7 @@ dialog::backdrop{background:rgba(35,44,69,.45);backdrop-filter:blur(2px)}
 .map img.m{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .map .cap{position:relative;z-index:1;margin:14px;background:rgba(255,253,249,.94);border-radius:16px;padding:14px 16px;max-width:300px}
 .map .cap b{font-family:var(--logo);font-weight:400;font-size:2.1rem;line-height:1;color:var(--leaf)}
-.map .cap b small{font-family:var(--f);font-size:.42em;font-weight:900;margin-left:4px;color:var(--ink)}
+.map .cap b small{font-family:var(--f);font-size:.42em;font-weight:700;margin-left:4px;color:var(--ink)}
 .map .cap h3{margin:4px 0 2px;font-size:1.12rem}
 .map .cap p{margin:0;color:var(--ink2);font-size:.88rem;line-height:1.6}
 .map .pet{position:absolute;z-index:1;right:6%;top:10%;width:clamp(70px,16vw,120px)}
@@ -391,7 +392,7 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
 .born.on{opacity:1;transform:none}
 .egg-tap{position:absolute;left:50%;top:6px;transform:translateX(-50%);z-index:3;font-size:.72rem;font-weight:700;color:#fff;background:var(--rose);border-radius:99px;padding:1px 11px;white-space:nowrap;animation:bob 1.6s ease-in-out infinite}
 @keyframes bob{50%{transform:translate(-50%,-4px)}}
-.hatch-msg{min-height:1.9em;font-weight:900;font-size:1.12rem;margin:10px 0 4px;color:var(--ink)}
+.hatch-msg{min-height:1.9em;font-weight:700;font-size:1.12rem;margin:10px 0 4px;color:var(--ink)}
 .hatch-msg em{font-style:normal;color:var(--rose)}
 .hatch-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:12px}
 .hatch-row button{font:inherit;font-weight:700;font-size:.86rem;border-radius:999px;padding:8px 18px;cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:#fff}
@@ -400,7 +401,7 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
 .metbar{flex:1 1 200px;font-size:.78rem;font-weight:700;color:var(--ink3)}
 .metbar .bar{height:6px;border-radius:3px;background:var(--paper2);margin-top:4px;overflow:hidden}
 .metbar .bar i{display:block;height:100%;width:0;border-radius:3px;background:linear-gradient(90deg,var(--leaf2),var(--leaf));transition:width .6s}
-.mon.met::before{content:"";position:absolute;z-index:2;right:10%;top:6%;width:16px;height:16px;border-radius:50%;background:var(--rose) url("img/props/icon_paw.webp") center/11px no-repeat;box-shadow:0 0 0 2px #fff}
+.mon.met::before{content:"";position:absolute;z-index:2;right:10%;top:6%;width:16px;height:16px;border-radius:50%;background:var(--rose) url("img/props/icon_paw_48.webp") center/11px no-repeat;box-shadow:0 0 0 2px #fff}
 .mon.flash{animation:flash 1.2s ease-out}
 @keyframes flash{0%{background:rgba(247,211,220,.9)}100%{background:transparent}}
 
@@ -412,7 +413,7 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
 .sim-in{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
 .sim-in label{font-weight:700;font-size:.86rem;color:var(--ink2)}
 .sim-val{font-family:var(--logo);font-size:clamp(2rem,8vw,2.6rem);color:var(--leaf);line-height:1}
-.sim-val small{font-family:var(--f);font-size:.4em;font-weight:900;color:var(--ink);margin-left:4px}
+.sim-val small{font-family:var(--f);font-size:.4em;font-weight:700;color:var(--ink);margin-left:4px}
 .sim input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;margin:6px 0 0;cursor:pointer}
 .sim input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--leaf) var(--p,30%),var(--paper2) var(--p,30%))}
 .sim input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--leaf) var(--p,30%),var(--paper2) var(--p,30%))}
@@ -483,7 +484,7 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
 <header class="top" id="top">
   <div class="wrap topbar">
     <a class="brand" href="#" aria-label="PawPlanet">
-      <img src="img/icon-180.png" alt="" width="32" height="32">
+      <img src="img/icon-64.png" alt="" width="32" height="32">
       <span class="wordmark">Paw Planet</span>
     </a>
     <nav class="nav" aria-label="Menu">
@@ -583,22 +584,22 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
 
 <!-- ================= 01 WORLD ================= -->
 <section id="world">
-  <button class="hpaw" type="button" data-paw="0" style="right:4%;top:120px" aria-label="paw"><img src="img/props/icon_paw.webp" alt=""></button>
+  <button class="hpaw" type="button" data-paw="0" style="right:4%;top:120px" aria-label="paw"><img src="img/props/icon_paw_48.webp" alt="" loading="lazy" decoding="async"></button>
   <div class="wrap">
     <div class="chap"><b>01</b><span data-i="ch1">About the planet</span></div>
     <h2 class="rv" data-i="w1H">この星のこと</h2>
     <p class="lead rv" data-i="w1Lead">PawPlanet には、ちいさなきまりが3つだけあります。</p>
     <div class="rules">
       <div class="rule rv">
-        <div class="art"><img src="img/pl/haririn_0.webp" alt="" width="360" height="360" style="width:30%"><img src="img/pl/pauwan_0.webp" alt="" width="360" height="360" style="width:40%"><img src="img/pl/whoppy_0.webp" alt="" width="360" height="360" style="width:30%"></div>
+        <div class="art"><img src="img/pl/haririn_0.webp" alt="" width="360" height="360" style="width:30%" loading="lazy" decoding="async"><img src="img/pl/pauwan_0.webp" alt="" width="360" height="360" style="width:40%" loading="lazy" decoding="async"><img src="img/pl/whoppy_0.webp" alt="" width="360" height="360" style="width:30%" loading="lazy" decoding="async"></div>
         <div><div class="num">1</div><h3 data-i="waH">なかまは、たまごから。</h3><p data-i="waP">この星のペットは、みんなたまごから生まれます。どの子に会えるかは、生まれてみてのおたのしみ。ときどき、きらりと色のちがう子も。</p></div>
       </div>
       <div class="rule rv">
-        <div class="art"><img src="img/props/icon_food.webp" alt="" style="width:16%;margin-bottom:6px"><img src="img/pl/nyanti_0.webp" alt="" width="360" height="360" style="width:42%"><img src="img/pl/unicorn_0.webp" alt="" width="360" height="360" style="width:42%"></div>
+        <div class="art"><img src="img/props/icon_food.webp" alt="" style="width:16%;margin-bottom:6px" width="223" height="234" loading="lazy" decoding="async"><img src="img/pl/nyanti_0.webp" alt="" width="360" height="360" style="width:42%" loading="lazy" decoding="async"><img src="img/pl/unicorn_0.webp" alt="" width="360" height="360" style="width:42%" loading="lazy" decoding="async"></div>
         <div><div class="num">2</div><h3 data-i="wbH">ごはんは、あなたの歩数。</h3><p data-i="wbP">人が歩いた一歩一歩が、ペットのごはんになります。よく歩いた日は、ペットもぐんと大きく。幼体から成長体、そして成体へと姿を変えていきます。</p></div>
       </div>
       <div class="rule rv">
-        <div class="art"><img src="img/props/signpost.webp" alt="" style="width:24%"><img class="pwalk" data-k="draco" src="img/walk/draco_1.webp" alt="" style="width:auto;height:150px"><img class="pwalk" data-k="whoppy" src="img/walk/whoppy_1.webp" alt="" style="width:auto;height:140px"></div>
+        <div class="art"><img src="img/props/signpost.webp" alt="" style="width:24%" width="219" height="240" loading="lazy" decoding="async"><img class="pwalk" data-k="draco" src="img/walk/draco_1.webp" alt="" style="width:auto;height:150px" width="218" height="200" loading="lazy" decoding="async"><img class="pwalk" data-k="whoppy" src="img/walk/whoppy_1.webp" alt="" style="width:auto;height:140px" width="159" height="200" loading="lazy" decoding="async"></div>
         <div><div class="num">3</div><h3 data-i="wcH">歩いた道が、旅になる。</h3><p data-i="wcP">歩いた距離だけ、ペットといっしょに地図の上を進みます。着いた街では、その土地の名産品がおみやげに。</p></div>
       </div>
     </div>
@@ -607,7 +608,7 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
 
 <!-- ================= 02 PETS ================= -->
 <section id="pets">
-  <button class="hpaw" type="button" data-paw="1" style="left:2%;bottom:40px" aria-label="paw"><img src="img/props/icon_paw.webp" alt=""></button>
+  <button class="hpaw" type="button" data-paw="1" style="left:2%;bottom:40px" aria-label="paw"><img src="img/props/icon_paw_48.webp" alt="" loading="lazy" decoding="async"></button>
   <div class="wrap">
     <div class="chap"><b>02</b><span data-i="ch2">Residents</span></div>
     <h2 class="rv" data-i="petsH">この星のなかまたち</h2>
@@ -621,7 +622,7 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
           <path id="ck2" d="M62 62 L72 76 L82 62 L94 72"/>
           <path id="ck3" d="M52 74 L48 92 M82 62 L88 46"/>
         </svg></span>
-        <img class="born" id="born" alt="" src="img/pets/pauwan_0.webp">
+        <img class="born" id="born" alt="" src="img/pets/pauwan_0.webp" loading="lazy" decoding="async">
       </button>
       <div>
         <h3 data-i="hatchH">たまごを、かえしてみよう</h3>
@@ -675,25 +676,25 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
   <span class="av"><img id="hudPet" src="img/walk/pauwan_1.webp" alt=""></span>
   <span><b class="mono" id="hudSteps">0</b> <span data-i="hudSteps">歩</span></span>
   <span class="sep"></span>
-  <span class="pw"><img src="img/props/icon_paw.webp" alt=""><span class="mono" id="hudPaw">0/5</span></span>
+  <span class="pw"><img src="img/props/icon_paw_48.webp" alt=""><span class="mono" id="hudPaw">0/5</span></span>
 </div>
 
 <!-- ================= 03 JOURNEY ================= -->
 <section id="journey">
-  <button class="hpaw" type="button" data-paw="2" style="right:3%;bottom:60px" aria-label="paw"><img src="img/props/icon_paw.webp" alt=""></button>
+  <button class="hpaw" type="button" data-paw="2" style="right:3%;bottom:60px" aria-label="paw"><img src="img/props/icon_paw_48.webp" alt="" loading="lazy" decoding="async"></button>
   <div class="wrap">
     <div class="chap"><b>03</b><span data-i="ch3">Journeys</span></div>
     <h2 class="rv" data-i="trH">どこまでも、歩いていける。</h2>
     <p class="lead rv" data-i="trLead">道は2つ。日本をめぐる旅と、世界をめぐる旅。どちらも、あなたの歩数で一歩ずつ進みます。</p>
     <div class="maps">
       <div class="map rv tilt">
-        <img class="m" src="img/bg/japan.webp" alt="" loading="lazy">
-        <img class="pet" src="img/pl/pauwan_0.webp" alt="" loading="lazy">
+        <img class="m" src="img/bg/japan.webp" alt="" loading="lazy" decoding="async">
+        <img class="pet" src="img/pl/pauwan_0.webp" alt="" loading="lazy" decoding="async">
         <div class="cap"><b>47<small data-i="uPref">都道府県</small></b><h3 data-i="tabJp">日本一周</h3><p data-i="jpSub">北海道から沖縄まで、47都道府県をめぐる旅。</p></div>
       </div>
       <div class="map rv tilt">
-        <img class="m" src="img/bg/world.webp" alt="" loading="lazy">
-        <img class="pet" src="img/pl/draco_0.webp" alt="" loading="lazy">
+        <img class="m" src="img/bg/world.webp" alt="" loading="lazy" decoding="async">
+        <img class="pet" src="img/pl/draco_0.webp" alt="" loading="lazy" decoding="async">
         <div class="cap"><b>112<small data-i="uCity">都市</small></b><h3 data-i="tabWorld">世界一周</h3><p data-i="worldSub">好きな大陸から出発して、112の都市をめぐる旅。</p></div>
       </div>
     </div>
@@ -713,14 +714,14 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
       <p class="fine" data-i="simFine">アプリの日本一周コース（北海道スタート）の道のりで計算した目安です。実際の進み方は、歩数が届くタイミングなどで前後します。</p>
     </div>
     <div class="cards-rail">
-      <figure class="pc"><img src="img/bg/hokkaido.webp" alt="" loading="lazy"><figcaption><b data-i="cHokkaido">北海道</b><span>JAPAN</span></figcaption></figure>
-      <figure class="pc"><img src="img/bg/tokyo.webp" alt="" loading="lazy"><figcaption><b data-i="cTokyo">東京</b><span>JAPAN</span></figcaption></figure>
-      <figure class="pc"><img src="img/bg/kyoto.webp" alt="" loading="lazy"><figcaption><b data-i="cKyoto">京都</b><span>JAPAN</span></figcaption></figure>
-      <figure class="pc"><img src="img/bg/okinawa.webp" alt="" loading="lazy"><figcaption><b data-i="cOkinawa">沖縄</b><span>JAPAN</span></figcaption></figure>
-      <figure class="pc"><img src="img/bg/taipei.webp" alt="" loading="lazy"><figcaption><b data-i="cTaipei">台北</b><span>WORLD</span></figcaption></figure>
-      <figure class="pc"><img src="img/bg/paris.webp" alt="" loading="lazy"><figcaption><b data-i="cParis">パリ</b><span>WORLD</span></figcaption></figure>
-      <figure class="pc"><img src="img/bg/newyork.webp" alt="" loading="lazy"><figcaption><b data-i="cNy">ニューヨーク</b><span>WORLD</span></figcaption></figure>
-      <figure class="pc"><img src="img/bg/sanfrancisco.webp" alt="" loading="lazy"><figcaption><b data-i="cSf">サンフランシスコ</b><span>WORLD</span></figcaption></figure>
+      <figure class="pc"><img src="img/bg/hokkaido.webp" alt="" loading="lazy" decoding="async"><figcaption><b data-i="cHokkaido">北海道</b><span>JAPAN</span></figcaption></figure>
+      <figure class="pc"><img src="img/bg/tokyo.webp" alt="" loading="lazy" decoding="async"><figcaption><b data-i="cTokyo">東京</b><span>JAPAN</span></figcaption></figure>
+      <figure class="pc"><img src="img/bg/kyoto.webp" alt="" loading="lazy" decoding="async"><figcaption><b data-i="cKyoto">京都</b><span>JAPAN</span></figcaption></figure>
+      <figure class="pc"><img src="img/bg/okinawa.webp" alt="" loading="lazy" decoding="async"><figcaption><b data-i="cOkinawa">沖縄</b><span>JAPAN</span></figcaption></figure>
+      <figure class="pc"><img src="img/bg/taipei.webp" alt="" loading="lazy" decoding="async"><figcaption><b data-i="cTaipei">台北</b><span>WORLD</span></figcaption></figure>
+      <figure class="pc"><img src="img/bg/paris.webp" alt="" loading="lazy" decoding="async"><figcaption><b data-i="cParis">パリ</b><span>WORLD</span></figcaption></figure>
+      <figure class="pc"><img src="img/bg/newyork.webp" alt="" loading="lazy" decoding="async"><figcaption><b data-i="cNy">ニューヨーク</b><span>WORLD</span></figcaption></figure>
+      <figure class="pc"><img src="img/bg/sanfrancisco.webp" alt="" loading="lazy" decoding="async"><figcaption><b data-i="cSf">サンフランシスコ</b><span>WORLD</span></figcaption></figure>
     </div>
     <div class="shelf rv">
       <div><h3 data-i="souvH">旅のおみやげ</h3><p data-i="souvP">着いた街では、その土地の名産品が手に入ります。旅の思い出が、少しずつ棚に並んでいきます。</p></div>
@@ -731,22 +732,22 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
 
 <!-- ================= 04 SEASONS ================= -->
 <section id="seasons">
-  <button class="hpaw" type="button" data-paw="3" style="left:46%;top:36px" aria-label="paw"><img src="img/props/icon_paw.webp" alt=""></button>
+  <button class="hpaw" type="button" data-paw="3" style="left:46%;top:36px" aria-label="paw"><img src="img/props/icon_paw_48.webp" alt="" loading="lazy" decoding="async"></button>
   <div class="wrap">
     <div class="chap"><b>04</b><span data-i="ch4">Seasons</span></div>
     <h2 class="rv" data-i="seH">この星の、季節のできごと</h2>
     <p class="lead rv" data-i="seLead">季節がめぐると、この星にも特別な道や、そのときだけ会えるなかまがやってきます。</p>
     <div class="seasons">
       <article class="season rv tilt">
-        <div class="pic"><img class="bg" src="img/bg/hatsuhinode.webp" alt="" loading="lazy"><div class="who"><img src="img/pl/fukumee_0.webp" alt="" loading="lazy" style="width:36%"></div></div>
+        <div class="pic"><img class="bg" src="img/bg/hatsuhinode.webp" alt="" loading="lazy" decoding="async"><div class="who"><img src="img/pl/fukumee_0.webp" alt="" loading="lazy" style="width:36%" width="360" height="360" decoding="async"></div></div>
         <div class="body"><small>NEW YEAR</small><h3 data-i="snH">お正月</h3><p data-i="snP">初日の出に向かって歩く、新しい年のはじまり。縁起のいいなかまが、顔を見せてくれることも。</p></div>
       </article>
       <article class="season rv tilt">
-        <div class="pic"><img class="bg" src="img/bg/star_hill.webp" alt="" loading="lazy"><div class="who"><img src="img/props/snowman.webp" alt="" loading="lazy" style="width:20%"><img src="img/pl/xmas_tonakai_0.webp" alt="" loading="lazy"><img src="img/pl/xmas_santa_0.webp" alt="" loading="lazy"></div></div>
+        <div class="pic"><img class="bg" src="img/bg/star_hill.webp" alt="" loading="lazy" decoding="async"><div class="who"><img src="img/props/snowman.webp" alt="" loading="lazy" style="width:20%" width="204" height="240" decoding="async"><img src="img/pl/xmas_tonakai_0.webp" alt="" loading="lazy" width="360" height="360" decoding="async"><img src="img/pl/xmas_santa_0.webp" alt="" loading="lazy" width="360" height="360" decoding="async"></div></div>
         <div class="body"><small>CHRISTMAS</small><h3 data-i="sxH">クリスマス</h3><p data-i="sxP">冬の星空の下を歩いて、聖なる夜へ。トナカイとサンタも、この季節だけの特別ななかまです。</p></div>
       </article>
       <article class="season rv tilt">
-        <div class="pic"><img class="bg" src="img/bg/sakura.webp" alt="" loading="lazy"><div class="who"><img src="img/pl/maneki_0.webp" alt="" loading="lazy"><img src="img/pl/inari_0.webp" alt="" loading="lazy"><img src="img/pl/komamori_0.webp" alt="" loading="lazy"></div></div>
+        <div class="pic"><img class="bg" src="img/bg/sakura.webp" alt="" loading="lazy" decoding="async"><div class="who"><img src="img/pl/maneki_0.webp" alt="" loading="lazy" width="360" height="360" decoding="async"><img src="img/pl/inari_0.webp" alt="" loading="lazy" width="360" height="360" decoding="async"><img src="img/pl/komamori_0.webp" alt="" loading="lazy" width="360" height="360" decoding="async"></div></div>
         <div class="body"><small>INVITE</small><h3 data-i="siH">なかまを招く</h3><p data-i="siP">友だちをこの星へ招くと、マネキ・イナリ・コマモリという縁起もののなかまに出会えます。</p></div>
       </article>
     </div>
@@ -762,7 +763,7 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
     <div class="app-card rv">
       <div>
         <div class="app-id">
-          <img src="img/icon-180.png" alt="" width="78" height="78">
+          <img src="img/icon-180.png" alt="" width="78" height="78" loading="lazy" decoding="async">
           <div><b>PawPlanet</b><span data-i="appSub">歩数でペットが育つ、旅のアプリ</span><em>iPhone ・ Android</em></div>
         </div>
         <div class="stores" id="stores" style="margin-top:22px">
@@ -784,11 +785,11 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
         <li><div><b data-i="f4H">節目のお祝いカード</b><span data-i="f4P">100万歩ごとや、一周を達成したときに、ペットが登場するお祝いカードが届きます。</span></div></li>
       </ul>
       <div class="shots" id="shots">
-        <figure class="tilt"><img data-shot="1_home" alt="" loading="lazy" width="540" height="1174"></figure>
-        <figure class="tilt"><img data-shot="3_map" alt="" loading="lazy" width="540" height="1174"></figure>
-        <figure class="tilt"><img data-shot="4_world" alt="" loading="lazy" width="540" height="1174"></figure>
-        <figure class="tilt"><img data-shot="7_specialty" alt="" loading="lazy" width="540" height="1174"></figure>
-        <figure class="tilt"><img data-shot="8_milestone" alt="" loading="lazy" width="540" height="1174"></figure>
+        <figure class="tilt"><img data-shot="1_home" alt="" loading="lazy" width="540" height="1174" decoding="async"></figure>
+        <figure class="tilt"><img data-shot="3_map" alt="" loading="lazy" width="540" height="1174" decoding="async"></figure>
+        <figure class="tilt"><img data-shot="4_world" alt="" loading="lazy" width="540" height="1174" decoding="async"></figure>
+        <figure class="tilt"><img data-shot="7_specialty" alt="" loading="lazy" width="540" height="1174" decoding="async"></figure>
+        <figure class="tilt"><img data-shot="8_milestone" alt="" loading="lazy" width="540" height="1174" decoding="async"></figure>
       </div>
     </div>
     <div class="subgrid">
@@ -812,7 +813,7 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
 
 <!-- ================= FAQ ================= -->
 <section id="faq">
-  <button class="hpaw" type="button" data-paw="4" style="right:6%;top:90px" aria-label="paw"><img src="img/props/icon_paw.webp" alt=""></button>
+  <button class="hpaw" type="button" data-paw="4" style="right:6%;top:90px" aria-label="paw"><img src="img/props/icon_paw_48.webp" alt="" loading="lazy" decoding="async"></button>
   <div class="wrap">
     <div class="chap"><b>?</b><span data-i="chFaq">FAQ</span></div>
     <h2 class="rv" data-i="faqH">よくある質問</h2>
@@ -849,9 +850,9 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
 
 <!-- ================= NIGHT ================= -->
 <section class="night" aria-labelledby="finH">
-  <img class="bg" src="img/bg/camp.webp" alt="" loading="lazy">
+  <img class="bg" src="img/bg/camp.webp" alt="" loading="lazy" width="800" height="480" decoding="async">
   <div class="sitters" aria-hidden="true">
-    <img src="img/pl/whoppy_0.webp" alt="" loading="lazy"><img src="img/pl/pauwan_0.webp" alt="" loading="lazy"><img src="img/pl/nyanti_0.webp" alt="" loading="lazy"><img src="img/pl/haririn_0.webp" alt="" loading="lazy">
+    <img src="img/pl/whoppy_0.webp" alt="" loading="lazy" decoding="async" width="360" height="360"><img src="img/pl/pauwan_0.webp" alt="" loading="lazy" decoding="async" width="360" height="360"><img src="img/pl/nyanti_0.webp" alt="" loading="lazy" decoding="async" width="360" height="360"><img src="img/pl/haririn_0.webp" alt="" loading="lazy" decoding="async" width="360" height="360">
   </div>
   <div class="in">
     <h2 id="finH" data-i="finH">今夜も、この星のどこかで。</h2>
@@ -1087,7 +1088,7 @@ document.getElementById('stores2').innerHTML=document.getElementById('stores').i
 /* ---- walking pets in the hero ---- */
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 var CAST=['pauwan','nyanti','whoppy','unicorn','draco','haririn','foxy','piyorin','pandan'];
-var small=innerWidth<640, n=small?5:9, wk=document.getElementById('walkers'), walkers=[];
+var small=innerWidth<640, n=small?5:9, wk=document.getElementById('walkers'), walkers=[], WALK_PRE=[];
 for(var i=0;i<n;i++){
   var k=CAST[i%CAST.length], d=small?26:38, el=document.createElement('div');
   el.className='walker';
@@ -1095,11 +1096,22 @@ for(var i=0;i<n;i++){
   el.style.cssText='--h:'+h+'px;--y:'+y+'%;--d:'+d+'s;--dl:'+(-(d/n)*i - (lane*1.3))+'s;z-index:'+(4+lane);
   var im=document.createElement('img'); im.alt=''; im.src='img/walk/'+k+'_1.webp'; el.appendChild(im); wk.appendChild(el);
   walkers.push({im:im,k:k,f:i%4});
-  for(var j=2;j<=4;j++){var p=new Image();p.src='img/walk/'+k+'_'+j+'.webp';}
+  for(var j=2;j<=4;j++){var p=new Image();p.src='img/walk/'+k+'_'+j+'.webp';WALK_PRE.push(p);}
 }
-var inline=[].slice.call(document.querySelectorAll('img.pwalk')).map(function(im,i){return {im:im,k:im.dataset.k,f:i*2};});
+var inline=[].slice.call(document.querySelectorAll('img.pwalk')).map(function(im,i){return {im:im,k:im.dataset.k,f:i*2,on:false};});
 if(reduce){wk.querySelectorAll('.walker').forEach(function(el,i){el.style.animation='none';el.style.transform='translateX('+(8+i*(84/n))+'vw)';});}
-else setInterval(function(){walkers.concat(inline).forEach(function(w){w.f=(w.f+1)%4;w.im.src='img/walk/'+w.k+'_'+(w.f+1)+'.webp';});},150);
+else{
+  // 絵の差し替えは、見えている時だけ（ヒーローが画面内／各 .pwalk が画面内）かつタブが表にある時だけ回す
+  var heroOn=true,walkIv=null;
+  function walkStep(w){w.f=(w.f+1)%4;w.im.src='img/walk/'+w.k+'_'+(w.f+1)+'.webp';}
+  function walkTick(){if(heroOn)walkers.forEach(walkStep);inline.forEach(function(w){if(w.on)walkStep(w);});}
+  function walkSync(){var want=document.visibilityState!=='hidden'&&(heroOn||inline.some(function(w){return w.on;}));
+    if(want&&!walkIv)walkIv=setInterval(walkTick,150);else if(!want&&walkIv){clearInterval(walkIv);walkIv=null;}}
+  onVisible(document.querySelector('.hero'),function(v){heroOn=v;walkSync();});
+  inline.forEach(function(w){onVisible(w.im,function(v){w.on=v;walkSync();});});
+  document.addEventListener('visibilitychange',walkSync);
+  walkSync();
+}
 
 /* ---- dex ---- */
 var filter='all', main=PETS.filter(function(p){return p.id<=50;}), sp=PETS.filter(function(p){return p.id>100;});
@@ -1172,20 +1184,24 @@ document.querySelectorAll('.chap span').forEach(function(sp){onVisible(sp,functi
 /* ---- planet view (canvas 3D) ---- */
 (function(){
   var stage=document.getElementById('pvStage'),cv=document.getElementById('pv'),ctx=cv.getContext('2d'),tag=document.getElementById('pvTag');
-  var D=Math.PI/180,GA=Math.PI*(3-Math.sqrt(5)),N=innerWidth<640?2600:4200,pts=[],land=0;
+  var MOB=innerWidth<768;
+  var D=Math.PI/180,GA=Math.PI*(3-Math.sqrt(5)),N=MOB?1500:4200,DS=MOB?1.3:1,pts=[],land=0; // DS: 点を減らした分だけ粒を少し大きくして、見た目の密度をそろえる
   function vec(la,lo){la*=D;lo*=D;return [Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)];}
   var PAW=[[-14,0,21],[14,-38,9],[33,-15,9.5],[33,15,9.5],[14,38,9],[-20,150,16],[10,175,9],[-44,-110,11],[52,120,10],[-30,95,7],[20,-120,8]];
   var C=PAW.map(function(a){return {v:vec(a[0],a[1]),c:Math.cos(a[2]*D)};});
   for(var i=0;i<N;i++){var y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),th=i*GA,p=[Math.cos(th)*r,y,Math.sin(th)*r],isL=false;
     for(var j=0;j<C.length;j++){var c=C[j];if(p[0]*c.v[0]+p[1]*c.v[1]+p[2]*c.v[2]>c.c+0.012*Math.sin(p[0]*31+p[2]*17)){isL=true;break;}}
-    if(isL)land++;pts.push({p:p,l:isL,s:Math.random()});}
+    if(isL)land++;var rs=Math.random();pts.push({p:p,l:isL,s:rs,h:Math.min(2,rs*3|0)});}
+  // 色の段：陸＝色味3段×明るさ8段×濃さ3段、海＝濃さ8段。同じ段の点は1本の path にまとめて fill 1回で描く
+  var NL=8,NA=3,NO=8,LC=[],OC=[],LB=[],OB=[];
+  for(var hh=0;hh<3;hh++)for(var ll=0;ll<NL;ll++)for(var aa=0;aa<NA;aa++){LC.push('hsla('+(105+(hh+.5)/3*35).toFixed(1)+',58%,'+(46+(ll+.5)/NL*30).toFixed(1)+'%,'+(.75+.25*(-.05+(aa+.5)/NA*1.05)).toFixed(3)+')');LB.push([]);}
+  for(var oo=0;oo<NO;oo++){OC.push('rgba(190,228,255,'+(.08+(oo+.5)/NO*.32).toFixed(3)+')');OB.push([]);}
+  function fillB(a,col){if(!a.length)return;ctx.fillStyle=col;ctx.beginPath();for(var j=0;j<a.length;j+=3){ctx.moveTo(a[j]+a[j+2],a[j+1]);ctx.arc(a[j],a[j+1],a[j+2],0,7);}ctx.fill();}
   document.getElementById('hPts').textContent=N;document.getElementById('hLand').textContent=Math.round(land/N*100)+'%';
-  var ORB=['pauwan','whoppy','nyanti','draco','unicorn','haririn'].map(function(k){var im=new Image();im.src='img/pl/'+k+'_0.webp';return {k:k,im:im,x:0,y:0,s:0};});
+  var ORB=['pauwan','whoppy','nyanti','draco','unicorn','haririn'].map(function(k){var im=new Image();if(reduce)im.onload=function(){draw();};im.src='img/pl/'+k+'_0.webp';return {k:k,im:im,x:0,y:0,s:0};});
   var yaw=0.12,pitch=-0.28,vy=0.0026,drag=null,W=0,H=0,dpr=1,t=0,running=false,hover=null,fpsN=0,fpsT=0;
-  function size(){var b=stage.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;}
-  size();addEventListener('resize',size);
-  function proj(p){var cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
-    var x=p[0]*cy+p[2]*sy,z=-p[0]*sy+p[2]*cy,y=p[1];return [x,y*cp-z*sp,y*sp+z*cp];}
+  function size(){var b=stage.getBoundingClientRect();dpr=Math.min(MOB?1.5:2,devicePixelRatio||1);W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;}
+  var rsz;size();addEventListener('resize',function(){clearTimeout(rsz);rsz=setTimeout(function(){size();if(reduce)draw();},150);});
   function orbit(a){var R=1.5,x=Math.cos(a)*R,z=Math.sin(a)*R,y=Math.sin(a*2)*.06,cp=Math.cos(pitch),sp=Math.sin(pitch);return [x,y*cp-z*sp,y*sp+z*cp];}
   function draw(){
     var cx=W/2,cy=H/2,R=Math.min(W,H)*(W<520?.26:.3);
@@ -1203,11 +1219,16 @@ document.querySelectorAll('.chap span').forEach(function(sp){onVisible(sp,functi
     // sphere body
     var b=ctx.createRadialGradient(cx-R*.35,cy-R*.4,R*.1,cx,cy,R);b.addColorStop(0,'#4D8CC4');b.addColorStop(.65,'#2A5594');b.addColorStop(1,'#1B3468');
     ctx.fillStyle=b;ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.fill();
-    for(var i=0;i<pts.length;i++){var q=pts[i],p=proj(q.p);if(p[2]<-.05)continue;var li=Math.max(0,.35+.65*(p[0]*-.45+p[1]*.55+p[2]*.7));
-      var sz=(q.l?2.1:.7)*(.6+.4*p[2])*(R/190)*1.35;
-      if(q.l){ctx.fillStyle='hsla('+(105+q.s*35)+',58%,'+(46+li*30)+'%,'+(0.75+0.25*p[2])+')';}
-      else{var tw=.5+.5*Math.sin(t*.05+q.s*40);ctx.fillStyle='rgba(190,228,255,'+(0.10+0.22*p[2]*li+0.08*tw)+')';}
-      ctx.beginPath();ctx.arc(cx+p[0]*R,cy-p[1]*R,sz,0,7);ctx.fill();}
+    // cos/sin はコマごとに1回だけ。後ろ側の点は奥行きだけ先に出して飛ばす
+    var cyw=Math.cos(yaw),syw=Math.sin(yaw),cpt=Math.cos(pitch),spt=Math.sin(pitch),k2=(R/190)*1.35*DS,kb;
+    for(kb=0;kb<LB.length;kb++)LB[kb].length=0;for(kb=0;kb<NO;kb++)OB[kb].length=0;
+    for(var i=0;i<pts.length;i++){var q=pts[i],v=q.p,px=v[0]*cyw+v[2]*syw,z0=-v[0]*syw+v[2]*cyw,pz=v[1]*spt+z0*cpt;if(pz<-.05)continue;
+      var py=v[1]*cpt-z0*spt,li=Math.max(0,.35+.65*(px*-.45+py*.55+pz*.7)),sz=(q.l?2.1:.7)*(.6+.4*pz)*k2,arr;
+      if(q.l){arr=LB[(q.h*NL+Math.min(NL-1,li*NL|0))*NA+Math.max(0,Math.min(NA-1,(pz+.05)/1.05*NA|0))];}
+      else{var tw=.5+.5*Math.sin(t*.05+q.s*40),al=.10+.22*pz*li+.08*tw;arr=OB[Math.max(0,Math.min(NO-1,(al-.08)/.32*NO|0))];}
+      arr.push(cx+px*R,cy-py*R,sz);}
+    for(kb=0;kb<NO;kb++)fillB(OB[kb],OC[kb]);
+    for(kb=0;kb<LB.length;kb++)fillB(LB[kb],LC[kb]);
     // rim light
     var rl=ctx.createRadialGradient(cx,cy,R*.82,cx,cy,R*1.02);rl.addColorStop(0,'rgba(160,220,255,0)');rl.addColorStop(1,'rgba(160,220,255,.5)');
     ctx.fillStyle=rl;ctx.beginPath();ctx.arc(cx,cy,R*1.02,0,7);ctx.fill();
@@ -1266,7 +1287,7 @@ document.querySelectorAll('.chap span').forEach(function(sp){onVisible(sp,functi
   // paw-print trail (mouse only)
   var scene=document.getElementById('scene'),last=0;
   scene.addEventListener('pointermove',function(e){if(e.pointerType!=='mouse'||reduce)return;var now=performance.now();if(now-last<90)return;last=now;
-    var b=scene.getBoundingClientRect(),p=document.createElement('img');p.src='img/props/icon_paw.webp';p.alt='';p.className='paw-trail';
+    var b=scene.getBoundingClientRect(),p=document.createElement('img');p.src='img/props/icon_paw_48.webp';p.alt='';p.className='paw-trail';
     p.style.left=(e.clientX-b.left)+'px';p.style.top=(e.clientY-b.top)+'px';p.style.transform='rotate('+(Math.random()*40-20)+'deg)';scene.appendChild(p);setTimeout(function(){p.remove();},1400);});
 })();
 
@@ -1312,7 +1333,7 @@ if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!reduce){
   var R=document.getElementById('simR'),V=document.getElementById('simV'),tr=document.getElementById('simTrack'),play=document.getElementById('simPlay'),dayEl=document.getElementById('simDay');
   var ST=PREF.steps,GOAL=ST[ST.length-1],timer=null,shown=0,anim=null;
   var h='<div class="ln"></div><div class="fl" id="simFl"></div>';ST.forEach(function(s,i){h+='<span class="dt" style="left:'+(s/GOAL*100)+'%"></span>';});
-  h+='<span class="ends" style="left:0" id="simE0"></span><span class="ends" style="right:0" id="simE1"></span><img class="me" id="simMe" src="img/walk/pauwan_1.webp" alt=""><span class="bubble" id="simB"></span>';
+  h+='<span class="ends" style="left:0" id="simE0"></span><span class="ends" style="right:0" id="simE1"></span><img class="me" id="simMe" src="img/walk/pauwan_1.webp" alt="" loading="lazy" decoding="async"><span class="bubble" id="simB"></span>';
   tr.innerHTML=h;var dts=tr.querySelectorAll('.dt'),fl=document.getElementById('simFl'),me=document.getElementById('simMe'),bub=document.getElementById('simB');
   function pref(steps){var k=0;for(var i=0;i<ST.length;i++)if(steps>=ST[i])k=i;return k;}
   function pname(i){return (PREF[lang]||PREF.en)[i];}

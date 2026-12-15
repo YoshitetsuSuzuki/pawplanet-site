@@ -7,14 +7,15 @@
 <meta name="description" content="PawPlanet（iPhone / Android）のよくあるご質問とお問い合わせ先。歩数・ランキング・引き継ぎ・購入・プライバシーについて。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap"></noscript>
 <style>
   /* 2026-11-02 全面改訂：8言語・目次・検索・折りたたみ。内容はアプリのコードと公開中のプライバシーポリシーで確認したものだけ。 */
   :root{
     --bg:#FBF6F0; --panel:#FFFFFF; --ink:#2E2A27; --muted:#79706A;
     --line:#ECE2D8; --accent:#E7898A; --accent-ink:#B85E62; --grass:#7FB27A; --soft:#FBE9E7;
     --shadow:0 1px 2px rgba(60,45,40,.04),0 10px 30px rgba(120,90,80,.07);
-    --f-body:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;
+    --f-body:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic","Meiryo",sans-serif;
     --f-round:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;
   }
   @media (prefers-color-scheme: dark){
@@ -33,6 +34,8 @@
   :root:lang(zh-Hans){--f-body:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;--f-round:var(--f-body)}
   :root:lang(zh-Hant){--f-body:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;--f-round:var(--f-body)}
   :root:lang(ko){--f-body:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;--f-round:var(--f-body)}
+  /* 英・西・独・仏は欧文用の端末フォントで（ヒラギノの欧文は幅が広く、折り返しが増えるため） */
+  :root:lang(en),:root:lang(es),:root:lang(de),:root:lang(fr){--f-body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans",sans-serif}
   :lang(ko) body{word-break:keep-all}
   *{box-sizing:border-box}
   html{scroll-padding-top:1rem}
