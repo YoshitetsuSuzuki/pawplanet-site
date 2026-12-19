@@ -477,6 +477,30 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
 .rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* promo movie */
+#movie{position:relative;background:linear-gradient(180deg,#0D1225 0%,#151C37 40%,#22305A 100%);color:#E8ECFA;overflow:hidden;padding:84px 0 64px}
+#movie .chap{color:#8C96BF}#movie .chap b{color:#FFD478}#movie .chap::after{background:rgba(255,255,255,.18)}
+#movie h2{color:#fff}#movie .lead{color:#B8C0DE;max-width:46em}
+.mv-head{text-align:center}.mv-head .chap{justify-content:center}.mv-head .chap::before{content:"";flex:0 0 46px;height:1px;background:rgba(255,255,255,.18)}
+.mv-head .lead{margin-left:auto;margin-right:auto}
+.mv-stage{position:relative;max-width:1120px;margin:30px auto 0;border-radius:22px;padding:10px;background:linear-gradient(135deg,rgba(159,227,176,.55),rgba(120,170,255,.35) 45%,rgba(255,212,120,.55));box-shadow:0 30px 80px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+.mv-stage::before{content:"";position:absolute;inset:-40px;z-index:-1;background:radial-gradient(60% 60% at 50% 50%,rgba(120,170,255,.28),transparent 70%);pointer-events:none}
+.mv-frame{position:relative;border-radius:14px;overflow:hidden;background:#0D1225;aspect-ratio:16/9}
+.mv-frame video{display:block;width:100%;height:100%;object-fit:cover}
+.mv-hud{position:absolute;font-size:.66rem;color:rgba(232,236,250,.85);pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.mv-hud.tl{left:16px;top:12px}.mv-hud.tl .blink{display:inline-block;width:7px;height:7px;border-radius:50%;background:#FF6B6B;margin-right:6px;vertical-align:1px;animation:mvRec 1.4s steps(2,end) infinite}
+@keyframes mvRec{50%{opacity:.15}}
+.mv-ctrl{position:absolute;right:12px;bottom:12px;display:flex;gap:8px}
+.mv-btn{font:inherit;font-size:.78rem;font-weight:700;color:#fff;background:rgba(13,18,37,.62);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:7px 14px;cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.mv-btn:hover{background:rgba(13,18,37,.85)}
+#mvSound.on{background:rgba(159,227,176,.28);border-color:rgba(159,227,176,.8)}
+.mv-bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.12)}.mv-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#9FE3B0,#FFD478)}
+.mv-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+.mv-chip{font:inherit;font-size:.82rem;font-weight:700;color:#DDE3F7;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 14px;cursor:pointer;transition:background .15s,border-color .15s}
+.mv-chip:hover,.mv-chip.on{background:rgba(159,227,176,.16);border-color:rgba(159,227,176,.7);color:#fff}
+.mv-note{text-align:center;font-size:.74rem;color:#8C96BF;margin-top:14px}
+@media(max-width:640px){#movie{padding:64px 0 48px}.mv-stage{padding:6px;border-radius:16px}.mv-frame{border-radius:11px}.mv-chip{font-size:.74rem;padding:6px 11px}}
 </style>
 </head>
 <body>
@@ -519,6 +543,7 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
     <div class="btns">
       <a class="btn solid" href="#world" data-i="heroExplore">この星をのぞく</a>
       <a class="btn ghost" href="#app" data-i="heroApp">アプリで旅に出る</a>
+      <a class="btn ghost" href="#movie" data-i="heroMovie">▶ 動画で見る</a>
     </div>
   </div>
   <div class="scene" id="scene">
@@ -553,6 +578,27 @@ footer .copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,
   </div>
 </div>
 
+
+<!-- ================= MOVIE ================= -->
+<section id="movie" aria-labelledby="mvH">
+  <div class="wrap">
+    <div class="mv-head">
+      <div class="chap"><b>▶</b><span data-i="chMv">Movie</span></div>
+      <h2 class="rv" id="mvH" data-i="mvH">1分でわかる、PawPlanet。</h2>
+      <p class="lead rv" data-i="mvLead">たまごから相棒が生まれて、歩いた分だけごはんがもらえて、旅が進む。世界のみんなと競ったり、友だちとチームで歩いたり。アプリの中を、ちょっとのぞいてみてください。</p>
+    </div>
+    <div class="mv-stage rv">
+      <div class="mv-frame">
+        <video id="mvVideo" muted playsinline loop preload="none" poster="video/promo_ja.jpg" aria-label="PawPlanet promo"></video>
+        <div class="mv-hud tl mono"><span class="blink"></span>PAWPLANET · PROMO</div>
+        <div class="mv-ctrl"><button class="mv-btn" type="button" id="mvSound" aria-pressed="false"></button><button class="mv-btn" type="button" id="mvPlay"></button></div>
+        <div class="mv-bar"><i id="mvBar"></i></div>
+      </div>
+    </div>
+    <div class="mv-chips" id="mvChips"></div>
+    <p class="mv-note" data-i="mvNote">※ 画面の名前や数字は、説明のための見本です。</p>
+  </div>
+</section>
 
 <!-- ================= 00 PLANET VIEW ================= -->
 <section id="planet" aria-labelledby="pvH">
@@ -1395,6 +1441,33 @@ document.getElementById('dlgEvo').addEventListener('click',function(e){var im=e.
   var on=false;onVisible(n,function(v){on=v;});setInterval(function(){if(on&&document.visibilityState==='visible')shoot(n.clientWidth*(.3+Math.random()*.7),n.clientHeight*Math.random()*.35);},3800);
 })();
 
+
+/* ---- promo movie ---- */
+(function(){
+  var MV={"ja": {"mvSoundOn": "🔊 音を出す", "mvSoundOff": "🔇 音を消す", "heroMovie": "▶ 動画で見る", "chMv": "Movie", "mvH": "1分でわかる、PawPlanet。", "mvLead": "たまごから相棒が生まれて、歩いた分だけごはんがもらえて、旅が進む。世界のみんなと競ったり、友だちとチームで歩いたり。アプリの中を、ちょっとのぞいてみてください。", "mvNote": "※ 画面の名前や数字は、説明のための見本です。", "mvPlay": "❚❚ 一時停止", "mvResume": "▶ 再生", "mvChips": ["たまご", "ごはん", "旅", "ランキング", "チーム"]}, "en": {"mvSoundOn": "🔊 Sound on", "mvSoundOff": "🔇 Sound off", "heroMovie": "▶ Watch the video", "chMv": "Movie", "mvH": "PawPlanet in one minute.", "mvLead": "A buddy hatches from an egg, your steps turn into food, and your journey moves on. Compete with walkers around the world, or walk as a team with friends. Take a quick peek inside the app.", "mvNote": "* Names and numbers on screen are samples for illustration.", "mvPlay": "❚❚ Pause", "mvResume": "▶ Play", "mvChips": ["Eggs", "Food", "Journeys", "Rankings", "Teams"]}, "zh-Hant": {"mvSoundOn": "🔊 開啟聲音", "mvSoundOff": "🔇 關閉聲音", "heroMovie": "▶ 看影片", "chMv": "Movie", "mvH": "1 分鐘認識 PawPlanet。", "mvLead": "從蛋裡孵出夥伴，走多少就能拿到多少飼料，旅程也跟著前進。和全世界的人一較高下，或和朋友組隊一起走。來看看 App 裡面吧。", "mvNote": "※ 畫面中的名字和數字是說明用的範例。", "mvPlay": "❚❚ 暫停", "mvResume": "▶ 播放", "mvChips": ["蛋", "飼料", "旅程", "排行榜", "組隊"]}, "zh-Hans": {"mvSoundOn": "🔊 打开声音", "mvSoundOff": "🔇 关闭声音", "heroMovie": "▶ 看视频", "chMv": "Movie", "mvH": "1 分钟认识 PawPlanet。", "mvLead": "从蛋里孵出伙伴，走多少就能拿到多少饲料，旅程也跟着前进。和全世界的人一较高下，或和朋友组队一起走。来看看 App 里面吧。", "mvNote": "※ 画面中的名字和数字是说明用的示例。", "mvPlay": "❚❚ 暂停", "mvResume": "▶ 播放", "mvChips": ["蛋", "饲料", "旅程", "排行榜", "组队"]}}, CH={"ja": [5.6, 13.1, 19.6, 26.1, 34.1], "en": [5.6, 13.1, 19.6, 26.1, 34.1], "zh-Hant": [5.6, 13.1, 19.6, 26.1, 34.1], "zh-Hans": [5.6, 13.1, 19.6, 26.1, 34.1]};
+  for(var L in MV){if(!T[L])T[L]={};for(var k in MV[L])T[L][k]=MV[L][k];}
+  var v=document.getElementById('mvVideo'),btn=document.getElementById('mvPlay'),bar=document.getElementById('mvBar'),chips=document.getElementById('mvChips'),snd=document.getElementById('mvSound');
+  if(!v)return;
+  var seen=false,user=false,cur='';
+  function mvLang(){return MV[lang]?lang:'en';}
+  function load(go){var l=mvLang();if(cur===l)return;cur=l;
+    v.poster='video/promo_'+l+'.jpg';v.src='video/promo_'+l+'.mp4';v.load();
+    if(go||(seen&&!user&&!reduce)){v.play().catch(function(){});}
+    renderChips();label();}
+  function label(){btn.textContent=v.paused?t('mvResume'):t('mvPlay');snd.textContent=v.muted?t('mvSoundOn'):t('mvSoundOff');snd.classList.toggle('on',!v.muted);snd.setAttribute('aria-pressed',v.muted?'false':'true');}
+  function renderChips(){var l=mvLang(),names=t('mvChips')||[],st=CH[l]||CH.ja;chips.innerHTML='';
+    names.forEach(function(n,i){var b=document.createElement('button');b.type='button';b.className='mv-chip';b.textContent=n;b.dataset.t=st[i];
+      b.onclick=function(){if(!v.src)load(true);var go=function(){v.currentTime=st[i]+0.05;};if(v.readyState<1)v.addEventListener('loadedmetadata',go,{once:true});else go();v.play().catch(function(){});user=false;};chips.appendChild(b);});}
+  btn.onclick=function(){if(!v.src)load(true);else if(v.paused)v.play().catch(function(){});else{v.pause();user=true;return;}user=false;};
+  snd.onclick=function(){v.muted=!v.muted;if(!v.muted){if(!v.src)load(true);if(v.paused){v.play().catch(function(){});}user=false;}label();};
+  v.addEventListener('play',label);v.addEventListener('pause',label);v.addEventListener('volumechange',label);
+  v.addEventListener('timeupdate',function(){if(v.duration)bar.style.width=(v.currentTime/v.duration*100)+'%';
+    var bs=chips.children,on=-1;for(var i=0;i<bs.length;i++){if(v.currentTime>=+bs[i].dataset.t)on=i;}
+    for(var j=0;j<bs.length;j++)bs[j].classList.toggle('on',j===on);});
+  onVisible(v,function(vis){if(vis){if(!seen){seen=true;}if(!v.src)load();if(!user&&!reduce)v.play().catch(function(){});}else if(!v.paused){v.pause();}});
+  LANG_HOOKS.push(function(){var was=v.src&&!v.paused;if(v.src||seen){cur='';load(was);}else{v.poster='video/promo_'+mvLang()+'.jpg';renderChips();}label();});
+  renderChips();label();
+})();
 apply(pick()); onScroll();
 })();
 </script>
